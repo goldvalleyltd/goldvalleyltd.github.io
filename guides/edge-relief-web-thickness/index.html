@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edge Relief & Web Thickness Constraints: DFM Rules for 3D High-Relief Challenge Coins</title>
+<meta name="description" content="Six edge cuts, six thickness floors — and the web math that decides whether a double-sided high-relief coin survives tooling instead of cold-shutting or punching through.">
+<link rel="canonical" href="https://goldvalleyltd.github.io/guides/edge-relief-web-thickness/">
+<meta property="og:title" content="Edge Relief & Web Thickness Constraints: DFM Rules for 3D High-Relief Challenge Coins">
+<meta property="og:description" content="Six edge cuts, six thickness floors — and the web math that decides whether a double-sided high-relief coin survives tooling instead of cold-shutting or punching through.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://goldvalleyltd.github.io/guides/edge-relief-web-thickness/">
+<meta name="google-site-verification" content="7lYSJzwFEwVVvmBxMrC_s2HmvsHmRAUf4DjqhZ7b164" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Edge Relief & Web Thickness Constraints: DFM Rules for 3D High-Relief Challenge Coins","description":"Six edge cuts, six thickness floors \u2014 and the web math that decides whether a double-sided high-relief coin survives tooling instead of cold-shutting or punching through.","datePublished":"2026-12-01","author":{"@type":"Organization","name":"GoldValley Ltd"},"publisher":{"@type":"Organization","name":"GoldValley Ltd"},"mainEntityOfPage":"https://goldvalleyltd.github.io/guides/edge-relief-web-thickness/"}</script>
+<link rel="stylesheet" href="/assets/style.css?v=75b6060c">
+</head>
+<body>
+<header class="site-header"><div class="wrap wide">
+  <a class="brand" href="/">GoldValley Engineering Lab</a>
+  <nav><a href="/tools/">Tools</a><a href="/guides/">Guides</a><a href="https://www.goldvalleyltd.com/">GoldValley.com</a></nav>
+</div></header>
+<main><div class="wrap wide">
+<div class="guide-layout">
+  <article class="guide">
+    <h1>Edge Relief & Web Thickness Constraints: DFM Rules for 3D High-Relief Challenge Coins</h1>
+    <p class="meta">2026-12-01 · 11 min read · GoldValley Engineering Lab</p>
+    <div class="article-body">
+<ul>
+<li><strong>Every edge cut has a thickness floor.</strong> Flat works at 2.0 mm (0.079"); diamond-cut needs 3.5 mm (0.138"); lettered needs 4.0 mm (0.157") — order below the floor and the tool cuts into the web.</li>
+<li><strong>"3.5 mm thick" is ambiguous, and the wrong reading is fatal.</strong> As rim thickness, a 3.5 mm base carries double-sided high relief with a 2.80 mm web. As peak-to-peak total thickness, the same order leaves a 0.30 mm web — below the 1.2 mm (0.047") cold-shut line.</li>
+<li><strong>Relief height is the budget, thickness is the wallet.</strong> High relief rises 1.60 mm (0.063") per face; two faces plus a 1.5 mm (0.059") safe web need 4.7 mm (0.185") peak-to-peak. Semi-relief at 0.75 mm (0.030") per face fits the same web in 3.0 mm (0.118").</li>
+<li><strong>The 55–65 g hand-feel band needs more metal than 44 × 3.5 mm holds.</strong> A 44 mm (1.73") H65 brass coin at 3.5 mm reaches 50.4 g (1.78 oz) even in high relief; 55 g needs 4.0 mm (0.157"), 65 g needs about 4.5 mm (0.177").</li>
+</ul>
+<p>A challenge coin fails in two places you never see on the artwork: the rim and the web between the two faces. The rim fails when the edge cut is deeper than the coin is thick — the diamond chamfer slices through the base plate. The web fails when two deep reliefs are carved into opposite faces of a blank that cannot carry both — the zinc freezes before the cavity fills, or the stamping die punches clean through. Both are set before tooling, by two numbers: edge cut and thickness. This guide works through both with the engine behind our <a href="https://goldvalleyltd.github.io/medal-coin-weight-lab/">Challenge Coin &amp; Medal Weight Lab</a>, so you can check your coin before the die is cut.</p>
+<h2 id="six-edges-six-thickness-floors">Six Edges, Six Thickness Floors</h2>
+<p>The edge is not decoration: it is the last operation on the coin, and it removes metal from the rim — the thinnest structural ring on the piece. The table below sets a minimum coin thickness for each of the six classic cuts, priced in grams by the lab's volume model on a standard 44 mm (1.73") coin at 3.5 mm (0.138") with semi-relief. All six clear the lab's web check at this thickness (core 2.86 mm, OPTIMAL); the floors are about the edge tool.</p>
+<table>
+<thead>
+<tr>
+<th>Edge cut</th>
+<th>Minimum thickness</th>
+<th>Volume factor</th>
+<th>Zinc 44 × 3.5 mm</th>
+<th>Brass 44 × 3.5 mm</th>
+<th>Floor driver</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flat (smooth)</td>
+<td>2.0 mm (0.079")</td>
+<td>1.000×</td>
+<td>37.3 g (1.32 oz)</td>
+<td>47.3 g (1.67 oz)</td>
+<td>No cut; the rim is the reference</td>
+</tr>
+<tr>
+<td>Reeded (milled)</td>
+<td>2.5 mm (0.098")</td>
+<td>0.985×</td>
+<td>36.7 g (1.29 oz)</td>
+<td>46.6 g (1.64 oz)</td>
+<td>96 teeth at 0.5–0.8 mm pitch need rim depth</td>
+</tr>
+<tr>
+<td>Rope (twisted)</td>
+<td>3.0 mm (0.118")</td>
+<td>0.965×</td>
+<td>36.0 g (1.27 oz)</td>
+<td>45.6 g (1.61 oz)</td>
+<td>Raised double-strand relief needs a bevel</td>
+</tr>
+<tr>
+<td>Diamond-cut</td>
+<td>3.5 mm (0.138")</td>
+<td>0.955×</td>
+<td>35.6 g (1.26 oz)</td>
+<td>45.2 g (1.59 oz)</td>
+<td>Diamond chamfer slices through a thinner web</td>
+</tr>
+<tr>
+<td>Wave (petal)</td>
+<td>3.2 mm (0.126")</td>
+<td>0.960×</td>
+<td>35.8 g (1.26 oz)</td>
+<td>45.4 g (1.60 oz)</td>
+<td>Scallops are cut into the die cavity</td>
+</tr>
+<tr>
+<td>Lettered</td>
+<td>4.0 mm (0.157")</td>
+<td>0.990×</td>
+<td>36.9 g (1.30 oz)</td>
+<td>46.8 g (1.65 oz)</td>
+<td>Serial motto on a 3.5–5.0 mm rim needs a split mould</td>
+</tr>
+</tbody>
+</table>
+<p>Two patterns matter. First, the weight cost of an edge is small — the deepest cut, diamond, removes only 4.5% of the coin's volume, about 1.7 g on a 44 mm zinc coin and 2.1 g in brass — so choose an edge for grip and light, never to save weight. Second, brass is a step change: at identical geometry it weighs about 27% more than zinc — the same 44 mm coin is 37.3 g in zinc, 47.3 g in brass, a different feel band with no change to the artwork.</p>
+<p>The two strict floors deserve a closer look. Diamond-cut is machined after plating with a CNC diamond tool — the source of its hard specular flash — but the chamfer is cut at an angle into the rim, so below 3.5 mm the tool breaks through the base plate. Lettered edges carry the serial number or unit motto around the rim, and a 4.0 mm rim is the minimum that keeps the characters legible and the three- or four-segment split mould closing cleanly. That is why the classic military coin is specified at 3.5–4.0 mm: the edge, not the face, sets the thickness. Tokens and small runs in the <a href="https://www.goldvalleyltd.com/challenge-coins/tokens/">challenge coin tokens</a> range often ship flat or reeded — they can hold the thinner blank.</p>
+<h2 id="the-web-between-two-reliefs">The Web Between Two Reliefs</h2>
+<p>Thickness is measured at the rim; relief sits on top of it. That single convention decides whether a coin survives tooling, because the lab's four relief styles rise by very different amounts above the field: flat enamel 0.0 mm, stamped 2D 0.35 mm (0.014"), semi-relief 0.75 mm (0.030"), deep high relief 1.60 mm (0.063") per face. The web is the metal left between the two faces after the enamel recesses are cut: base thickness minus twice the recess depth (0.35 mm per face for high relief), flagged CRITICAL below 1.2 mm (0.047") and MARGINAL below 1.6 mm (0.063").</p>
+<table>
+<thead>
+<tr>
+<th>Base thickness (44 mm zinc, high relief)</th>
+<th>Engine web</th>
+<th>Coin weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3.0 mm (0.118")</td>
+<td>2.30 mm (0.091")</td>
+<td>34.6 g (1.22 oz)</td>
+</tr>
+<tr>
+<td>3.5 mm (0.138")</td>
+<td>2.80 mm (0.110")</td>
+<td>39.7 g (1.40 oz)</td>
+</tr>
+<tr>
+<td>4.0 mm (0.157")</td>
+<td>3.30 mm (0.130")</td>
+<td>44.8 g (1.58 oz)</td>
+</tr>
+<tr>
+<td>4.5 mm (0.177")</td>
+<td>3.80 mm (0.150")</td>
+<td>49.9 g (1.76 oz)</td>
+</tr>
+<tr>
+<td>5.0 mm (0.197")</td>
+<td>4.30 mm (0.169")</td>
+<td>55.0 g (1.94 oz)</td>
+</tr>
+</tbody>
+</table>
+<p>Every row passes the lab's web check — even 3.0 mm — because the lab measures thickness at the rim and treats relief as added metal. That is the correct reading — and the trap, because the purchase order rarely says "rim thickness". If the shop reads 3.5 mm as peak-to-peak total thickness, the arithmetic flips. The web becomes total thickness minus both reliefs:</p>
+<p>$$T_{web} = T_{total} - (T_{relief_front} + T_{relief_back})$$</p>
+<p>At 3.5 mm total with 1.60 mm relief on each face, the web is 3.5 − 1.6 − 1.6 = 0.30 mm (0.012"), a quarter of the 1.2 mm critical line. Holding a 1.5 mm (0.059") safe web under that reading needs 1.6 + 1.6 + 1.5 = 4.7 mm (0.185") on the order. Semi-relief is forgiving: 0.75 mm per face leaves a 2.00 mm (0.079") web at 3.5 mm total, stamped 2D leaves 2.80 mm (0.110") — which is why this failure belongs to double-sided high relief specifically, not to relief in general.</p>
+<p>The fix costs nothing at the tooling stage and everything after it: write rim thickness on the drawing, state the relief height per face beside it, and hold a 3.5 mm (0.138") base for any double-sided high-relief coin. The lab's high-relief style carries exactly that rule, and at that base the web is 2.80 mm with room to spare. Three more shop rules protect the web: hold the draft angle at 1.5°–3.0° so deep relief releases without tearing, keep adjacent walls within a 1:1.5 ratio so one side does not freeze while the other fills, and offset deep recesses front-to-back so the thinnest points do not line up.</p>
+<h2 id="how-thin-webs-fail">How Thin Webs Fail</h2>
+<p>A thin web does not announce itself on the artwork. It shows up in the press, in three failures — each pointing at a different number on the order.</p>
+<p><strong>Cold shut in die-cast zinc.</strong> Molten Zamak 3 must cross the full diameter of the coin through a web that may be only a millimetre thick. When the web is too thin, the flow front freezes before the cavity fills, and the coin comes back with a visible flow line across the field — a cold shut — or missing fill at the far rim. The lab flags any web under 1.2 mm as a critical cold-shut risk, and under 1.6 mm it warns to offset the front and back recesses so the freezing fronts do not meet at one thin point. The cure is thickness or heat — thickness is the one the buyer controls.</p>
+<p><strong>Punch-through in stamped brass.</strong> Stamped H65 brass fails differently. Its cold-worked rise is capped near 0.8 mm (0.031"), against 3–5 mm of sculptural rise in die-cast zinc — so a brass blank ordered for deep relief gets its die driven into metal that cannot flow. Below a 1.2 mm web the die can punch clean through the base plate, ghosting the front relief onto the back face. The same 1.2 mm line governs both alloys, for opposite reasons: zinc fails by freezing, brass by force.</p>
+<p><strong>Die cracking and sink marks.</strong> A web that survives the first shot can still kill the tool. Deep relief on both faces concentrates stress at the thinnest section of the die, and a die that cracks at 10,000 shots instead of lasting 50,000–100,000 turns a cheap coin expensive. The subtler symptom is the sink mark: a high relief on one face pulls metal as it cools and dimples the flat field on the other — which is why the shop's fix for a one-sided monument relief is a balancing recess or a light waffle texture on the reverse, never a thinner base.</p>
+<p>Weight is the last check. The 55–65 g band that reads as a proper challenge coin is not reachable at 44 × 3.5 mm: a 44 mm H65 brass coin at 3.5 mm computes as 50.4 g (1.78 oz) in high relief, 48.1 g (1.70 oz) with a diamond-cut edge — both short of 55 g. The same coin reaches 56.9 g (2.01 oz) at 4.0 mm and 63.3 g (2.23 oz) at 4.5 mm; in zinc it is 39.7 g (1.40 oz) at 3.5 mm. So if the brief says "heavy, like the real thing", the answer is a 4.0–4.5 mm brass blank with a diamond or reeded edge — not thicker zinc, and not a 3.5 mm blank with deeper relief. Run your specification through the <a href="https://goldvalleyltd.github.io/medal-coin-weight-lab/">Challenge Coin &amp; Medal Weight Lab</a> before approving artwork: enter diameter, thickness, relief, alloy, and edge cut for weight, web verdict, and tactile grade. If the lab flags the web, change the thickness — not the relief.</p>
+<blockquote>
+<p><strong>📋 Copy-Paste Spec for Your Custom 3D High-Relief Challenge Coin RFQ:</strong> Shape: round, 44 mm × 3.5 mm (1.73" × 0.138") rim thickness, as stated on the drawing. Alloy: Zamak 3 die-cast zinc (6.6–6.7 g/cm³) or H65 stamped brass (8.4–8.5 g/cm³, ASTM C26800). Relief: 3D deep high relief, 1.60 mm (0.063") per face; net web ≥ 1.5 mm (0.059"), never below 1.2 mm (0.047"). Edge: diamond-cut (≥ 3.5 mm) or lettered (≥ 4.0 mm); reeded for thinner blanks. Draft 1.5°–3.0°; adjacent wall ratio ≤ 1:1.5; front/back deep recesses offset. Finish: per plating chart; salt spray 48–72 h; AQL 1.5 Major / 4.0 Minor. MOQ 300 pcs; sample 3–7 working days; bulk 12–18 working days.</p>
+</blockquote>
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+<h3 id="can-i-order-a-35-mm-coin-with-diamond-cut-edge-and-double-sided-high-relief">Can I order a 3.5 mm coin with diamond-cut edge and double-sided high relief?</h3>
+<p>Yes — 3.5 mm is the diamond-cut floor and the lab's minimum base for high relief, and the engine rates it OPTIMAL with a 2.80 mm web. The condition is that 3.5 mm means rim thickness on the drawing — if your supplier reads it as peak-to-peak total thickness, the web collapses to 0.30 mm and the coin cannot be made. State "rim thickness 3.5 mm, relief 1.60 mm per face" on the order.</p>
+<h3 id="why-does-the-same-coin-weigh-less-in-zinc-than-in-brass">Why does the same coin weigh less in zinc than in brass?</h3>
+<p>Density. Zamak 3 zinc is 6.6–6.7 g/cm³ and H65 brass is 8.4–8.5 g/cm³, so at identical geometry brass weighs about 27% more — a 44 mm coin at 3.5 mm is 37.3 g in zinc and 47.3 g in brass with semi-relief. It is also why zinc carries 3–5 mm of sculptural relief while stamped brass is capped near 0.8 mm: zinc is cast liquid, brass is coined solid.</p>
+<h3 id="my-coin-is-44-mm-and-35-mm-but-feels-light-what-do-i-change">My coin is 44 mm and 3.5 mm but feels light. What do I change?</h3>
+<p>Add thickness or switch alloy, in that order. At 44 × 3.5 mm the heaviest honest combination — H65 brass, high relief, flat edge — is 50.4 g, short of the 55 g band. Going to 4.0 mm reaches 56.9 g; 4.5 mm reaches 63.3 g. Deeper relief alone adds almost nothing: high relief instead of semi-relief adds about 3 g. Do not chase weight with a bigger diameter unless the artwork wants it — diameter is the most expensive lever.</p>
+<p>Browse the full range at <a href="https://www.goldvalleyltd.com/challenge-coins/">custom challenge coins</a>, including <a href="https://www.goldvalleyltd.com/challenge-coins/corporate/">corporate challenge coins</a>.</p>
+    </div>
+    <div class="cta-box">
+      <p><strong>Have a custom project in mind?</strong> Send your artwork and we will return a free rendering with a quote.</p>
+      <p><a class="cta-btn" href="https://www.goldvalleyltd.com/contact-us/">Request a Free Quote</a></p>
+    </div>
+    <p class="back"><a href="/guides/">← All guides</a></p>
+  </article>
+  <aside class="guide-sidebar">
+    <div class="sidebar-tool">
+      <p><strong>Try it live</strong></p>
+      <p><a href="https://goldvalleyltd.github.io/medal-coin-weight-lab/">Challenge Coin & Medal Weight Lab</a></p>
+      <p>The interactive calculator behind this guide.</p>
+    </div>
+    <nav class="toc"><p>Contents</p><ul><li><a href="#six-edges-six-thickness-floors">Six Edges, Six Thickness Floors</a></li><li><a href="#the-web-between-two-reliefs">The Web Between Two Reliefs</a></li><li><a href="#how-thin-webs-fail">How Thin Webs Fail</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li></ul></nav>
+  </aside>
+</div>
+
+</div></main>
+<footer class="site-footer"><div class="wrap wide">
+  <p>Built by <a href="https://www.goldvalleyltd.com/">GoldValley Ltd</a> — custom challenge coins, medals, enamel pins &amp; barware. Questions about a project? <a href="https://www.goldvalleyltd.com/contact-us/">Contact us</a>.</p>
+</div></footer>
+</body>
+</html>
