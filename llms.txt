@@ -10,6 +10,7 @@
 
 ## Engineering Guides
 
+- [NSS 48h vs. 96h: What Salt Spray Testing Actually Proves About Plated Zinc Alloy](https://goldvalleyltd.github.io/guides/salt-spray-nss-48h-vs-96h/): A 48-hour pass and a 96-hour pass are different promises: chamber conditions, the five-layer plating stack, and what the test cannot prove about real-world wear.
 - [Edge Relief & Web Thickness Constraints: DFM Rules for 3D High-Relief Challenge Coins](https://goldvalleyltd.github.io/guides/edge-relief-web-thickness/): Six edge cuts, six thickness floors — and the web math that decides whether a double-sided high-relief coin survives tooling instead of cold-shutting or punching through.
 - [Food-Grade Silicone O-Ring Tolerances and Friction Coefficients in Bottle Neck Sealing](https://goldvalleyltd.github.io/guides/silicone-o-ring-sealing-tolerances/): An 18.5 mm bore that varies by a full millimetre: how a stepped silicone ring stack, Shore A 45–55, and 20–35 N of pull force seal a bottle neck that is never the same size twice.
 - [Medal Neck Strain & Jump Ring Fatigue: The Dynamic Physics of Marathon Finisher Medals](https://goldvalleyltd.github.io/guides/medal-neck-strain-engineering/): Why marathon medals strain necks and snap jump rings: 2.5g celebration loads, ribbon-width pressure math, and the weight bands that keep a finisher medal comfortable — computed with the lab engine.

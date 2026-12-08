@@ -100,9 +100,12 @@ def parse_guide(path):
         sys.exit(f"ERROR: {path.name} has no YAML frontmatter block")
     meta = yaml.safe_load(m.group(1))
     body = m.group(2)
-    for key in ("title", "slug", "description", "date", "tool", "tool_name"):
+    for key in ("title", "slug", "description", "date"):
         if not meta.get(key):
             sys.exit(f"ERROR: {path.name} frontmatter missing '{key}'")
+    # tool / tool_name are optional: a guide with no paired lab (e.g.
+    # GH-006 salt spray) renders without the sidebar tool card instead
+    # of pointing at an unrelated calculator.
     # Drop a leading H1 if it duplicates the frontmatter title. The body
     # usually starts with a blank line after the frontmatter block, so
     # allow leading whitespace (without it the strip silently misses and
@@ -237,6 +240,15 @@ def main():
             extension_configs={"toc": {"toc_depth": "2-3"}})
         check_body(path, html)
         url = f"{SITE}/guides/{meta['slug']}/"
+        sidebar_tool = ""
+        if meta.get("tool") and meta.get("tool_name"):
+            sidebar_tool = (
+                '<div class="sidebar-tool">\n'
+                "      <p><strong>Try it live</strong></p>\n"
+                f'      <p><a href="{meta["tool"]}">{meta["tool_name"]}</a></p>\n'
+                "      <p>The interactive calculator behind this guide.</p>\n"
+                "    </div>"
+            )
         page = render_template(
             guide_tpl,
             title=meta["title"],
@@ -244,8 +256,7 @@ def main():
             read_mins=meta["_read_mins"],
             description=meta["description"],
             toc=build_toc(body),
-            tool_url=meta["tool"],
-            tool_name=meta["tool_name"],
+            sidebar_tool=sidebar_tool,
             content=html,
             guide_url=url,
         )
