@@ -6,6 +6,8 @@ date: 2026-11-16
 topic: "Challenge Coins"
 tool: https://goldvalleyltd.github.io/medal-coin-weight-lab/
 tool_name: "Challenge Coin & Medal Weight Lab"
+image: assets/guides/brass-vs-zinc-alloy-coins.webp
+image_alt: "Gold brass challenge coin on a display easel"
 ---
 
 # Zinc Alloy vs. Brass for Custom Challenge Coins: Density, Die-Casting Tonnage, and Tactile Cost-Efficiency

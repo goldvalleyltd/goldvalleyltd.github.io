@@ -6,6 +6,8 @@ date: 2026-11-17
 topic: "Custom Medals"
 tool: https://goldvalleyltd.github.io/medal-coin-weight-lab/
 tool_name: "Challenge Coin & Medal Weight Lab"
+image: assets/guides/medal-neck-strain-engineering.webp
+image_alt: "Marathon finisher medal with ribbon and jump ring"
 ---
 
 # Medal Neck Strain & Jump Ring Fatigue: The Dynamic Physics of Marathon Finisher Medals

@@ -6,6 +6,8 @@ date: 2026-12-01
 topic: "Challenge Coins"
 tool: https://goldvalleyltd.github.io/medal-coin-weight-lab/
 tool_name: "Challenge Coin & Medal Weight Lab"
+image: assets/guides/edge-relief-web-thickness.webp
+image_alt: "Macro view of a diamond-cut challenge coin edge showing relief depth"
 ---
 
 # Edge Relief & Web Thickness Constraints: DFM Rules for 3D High-Relief Challenge Coins

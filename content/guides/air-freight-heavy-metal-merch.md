@@ -4,6 +4,8 @@ slug: air-freight-heavy-metal-merch
 description: "Metal merch bills on the scale, not the tape measure: dimensional vs. gross weight, the 18 kg anti-burst carton cap, and worked freight numbers for 2,000 medals."
 date: 2026-12-15
 topic: "Custom Medals"
+image: assets/guides/air-freight-heavy-metal-merch.webp
+image_alt: "Custom medals packed in presentation boxes for bulk shipment"
 ---
 
 # The True Cost of Air Freight in High-Density Metal Merch: Avoiding the 200kg Freight Shock

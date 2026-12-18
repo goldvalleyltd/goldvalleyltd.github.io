@@ -6,6 +6,8 @@ date: 2026-11-24
 topic: "Wine Stoppers"
 tool: https://goldvalleyltd.github.io/winestopper-physics-lab/
 tool_name: "Wine Stopper Physics Lab"
+image: assets/guides/silicone-o-ring-sealing-tolerances.webp
+image_alt: "Wine stopper side view showing stepped silicone sealing rings"
 ---
 
 # Food-Grade Silicone O-Ring Tolerances and Friction Coefficients in Bottle Neck Sealing

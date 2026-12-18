@@ -4,6 +4,8 @@ slug: salt-spray-nss-48h-vs-96h
 description: "A 48-hour pass and a 96-hour pass are different promises: chamber conditions, the five-layer plating stack, and what the test cannot prove about real-world wear."
 date: 2026-12-08
 topic: "Custom Medals"
+image: assets/guides/salt-spray-nss-48h-vs-96h.webp
+image_alt: "Plating finish options for zinc alloy: antique, pearl, bright and black nickel"
 ---
 
 # NSS 48h vs. 96h: What Salt Spray Testing Actually Proves About Plated Zinc Alloy

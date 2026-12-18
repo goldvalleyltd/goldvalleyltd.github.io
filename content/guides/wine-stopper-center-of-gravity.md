@@ -6,6 +6,8 @@ date: 2026-11-16
 topic: "Wine Stoppers"
 tool: https://goldvalleyltd.github.io/winestopper-physics-lab/
 tool_name: "Wine Stopper Physics Lab"
+image: assets/guides/wine-stopper-center-of-gravity.webp
+image_alt: "Stag head zinc alloy wine stopper seated in a wine bottle"
 ---
 
 # Center of Gravity & Toppling Moments in Zinc Alloy Wine Stoppers: A Physical Modeling Approach
