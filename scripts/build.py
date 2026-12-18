@@ -270,7 +270,7 @@ def main():
 
     guides.sort(key=lambda g: str(g[0]["date"]), reverse=True)
     rows = "".join(guide_row(m, url) for m, url in guides)
-    latest_rows = "".join(guide_row(m, url) for m, url in guides[:3])
+    latest_rows = "".join(guide_row(m, url) for m, url in guides[:10])
     tool_cards = "".join(tool_card(t) for t in TOOLS)
 
     home_body = render_template(home_tpl, tool_cards=tool_cards,
