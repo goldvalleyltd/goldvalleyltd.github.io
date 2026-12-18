@@ -58,3 +58,5 @@ p.lede{color:#9fb0c0;margin:0 0 28px;font-size:17px}
 @media (max-width:900px){.guide-layout{grid-template-columns:1fr}.guide-sidebar{position:static}}
 @media (max-width:720px){.tool-grid{grid-template-columns:1fr}.hero h1{font-size:27px}}
 @media (max-width:560px){h1{font-size:24px}.site-header nav a{margin-left:12px}}
+
+.hero-image { width: 100%; height: auto; border-radius: 8px; margin: 1rem 0; }

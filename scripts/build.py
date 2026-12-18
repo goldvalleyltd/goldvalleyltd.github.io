@@ -249,6 +249,20 @@ def main():
                 "      <p>The interactive calculator behind this guide.</p>\n"
                 "    </div>"
             )
+        # Optional hero image (frontmatter image: assets/guides/<slug>.webp,
+        # image_alt: ...). One image per guide since 2026-12-18; older
+        # guides without the field render without one.
+        hero_image = ""
+        og_image = ""
+        if meta.get("image"):
+            img_path = ROOT / meta["image"]
+            if not img_path.exists():
+                sys.exit(f"ERROR: {path.name} image not found: {meta['image']}")
+            alt = meta.get("image_alt") or meta["title"]
+            hero_image = (f'<img class="hero-image" src="/{meta["image"]}" '
+                          f'alt="{alt}" loading="eager">')
+            og_image = (f'<meta property="og:image" '
+                        f'content="{SITE}/{meta["image"]}">')
         page = render_template(
             guide_tpl,
             title=meta["title"],
@@ -259,11 +273,13 @@ def main():
             sidebar_tool=sidebar_tool,
             content=html,
             guide_url=url,
+            hero_image=hero_image,
         )
         full = render_template(
             base, title=meta["title"], description=meta["description"],
             canonical=url, og_type="article", body=page, wrap_class="wide",
             json_ld=json_ld_article(meta, url), gsc_meta=GSC_META, css_version=css_version(),
+            og_image=og_image,
         )
         write(ROOT / "guides" / meta["slug"] / "index.html", full)
         guides.append((meta, url))
@@ -287,7 +303,7 @@ def main():
         json_ld=('{"@context":"https://schema.org","@type":"WebSite",'
                  '"name":"GoldValley Engineering Lab",'
                  f'"url":"{SITE}/"}}'),
-        gsc_meta=GSC_META, css_version=css_version())
+        gsc_meta=GSC_META, css_version=css_version(), og_image="")
     write(ROOT / "index.html", home)
 
     tools_body = render_template(tools_tpl, tool_cards=tool_cards)
@@ -300,7 +316,7 @@ def main():
         json_ld=('{"@context":"https://schema.org","@type":"WebPage",'
                  '"name":"Interactive Tools — GoldValley Engineering Lab",'
                  f'"url":"{SITE}/tools/"}}'),
-        gsc_meta=GSC_META, css_version=css_version())
+        gsc_meta=GSC_META, css_version=css_version(), og_image="")
     write(ROOT / "tools" / "index.html", tools)
 
     guides_body = render_template(guides_tpl, guide_rows=rows,
@@ -315,7 +331,7 @@ def main():
         json_ld=('{"@context":"https://schema.org","@type":"WebPage",'
                  '"name":"Engineering Guides — GoldValley Engineering Lab",'
                  f'"url":"{SITE}/guides/"}}'),
-        gsc_meta=GSC_META, css_version=css_version())
+        gsc_meta=GSC_META, css_version=css_version(), og_image="")
     write(ROOT / "guides" / "index.html", guides_page)
 
     today = date.today().isoformat()
